@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sport Analyzer</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101827;color:white;font-family:Arial,sans-serif}
+header{background:#172438;padding:22px;text-align:center;border-bottom:2px solid #21d49a}
+h1{color:#21d49a;margin:0;font-size:27px}
+header p{color:#b7c5d6;margin-bottom:0}
+main{padding:18px;max-width:700px;margin:auto}
+.card{background:#1b2a40;padding:18px;border-radius:12px;margin-bottom:15px}
+h2{font-size:18px;color:#21d49a;margin-top:0}
+select,button{width:100%;padding:13px;border:0;border-radius:8px;margin-top:10px;font-size:15px}
+select{background:#263b55;color:white}
+button{background:#21d49a;color:#102033;font-weight:bold}
+.result{color:#b7c5d6;line-height:1.6}
+footer{text-align:center;color:#8192a8;padding:20px;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+<h1>⚽ SPORT ANALYZER</h1>
+<p>Análisis inteligente de apuestas deportivas</p>
+</header>
+<main>
+<div class="card">
+<h2>Panel de análisis</h2>
+<p>Bienvenido a Sport Analyzer.</p>
+<p class="result">Tu centro de estadísticas, clasificación y pronósticos deportivos.</p>
+</div>
+
+<div class="card">
+<h2>Seleccionar competición</h2>
+<select id="liga">
+<option>Premier League</option>
+<option>LaLiga</option>
+<option>Serie A</option>
+<option>Bundesliga</option>
+<option>Ligue 1</option>
+<option>Champions League</option>
+<option>Europa League</option>
+<option>Conference League</option>
+</select>
+<button onclick="analizar()">Buscar partidos</button>
+</div>
+
+<div class="card">
+<h2>Resultados del análisis</h2>
+<div id="resultado" class="result">
+Selecciona una competición para comenzar.
+</div>
+</div>
+</main>
+<footer>SPORT ANALYZER · Tu fútbol, analizado</footer>
+<script>
+function analizar(){
+let liga=document.getElementById("liga").value;
+document.getElementById("resultado").innerHTML=
+"Competición seleccionada: "+liga+
+"<br><br>El siguiente paso será conectar los datos reales de partidos, clasificaciones y estadísticas.";
+}
+</script>
+</body>
+</html>
+
+HTML
